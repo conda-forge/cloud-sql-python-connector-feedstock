@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cloud-sql-python-connector
-  version: "1.22.0"
+  version: "1.24.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 17cab0a669558963abd0121378216ae2b8ee88d11de718072f2ab4b68a97a183
+  sha256: afb90dde1520502425da7f9c974851f0da81f6b4e562733951a2d7a17dc859b4
 
 build:
   number: 0
